@@ -1,0 +1,9 @@
+# Screenshots
+
+Add your application screenshots here:
+
+- `dashboard.png` — Main dashboard view (light mode)
+- `dark-mode.png` — Dashboard in dark mode
+- `task-form.png` — Create/Edit task modal
+
+Run the app locally, take screenshots, and place them in this folder.
